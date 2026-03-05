@@ -534,5 +534,3 @@ kim validate
 - Additional webhook integrations (Teams, Discord, etc.)
 
 ---
-
-*Start small. Keep it in mind.*
